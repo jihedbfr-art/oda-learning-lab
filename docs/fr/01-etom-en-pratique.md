@@ -6,7 +6,7 @@ Ressource communautaire non officielle, sans lien avec TM Forum. Prérequis : [m
 
 ## Ce qu'est eTOM, et ce qu'il n'est pas
 
-eTOM est le Business Process Framework de TM Forum. C'est une carte partagée de ce que fait une entreprise télécom, pour que des personnes de sociétés différentes puissent désigner la même chose et l'entendre de la même façon. C'est une manière de classer et de discuter des processus.
+eTOM est le Business Process Framework de TM Forum. C'est une carte partagée de ce que fait une entreprise télécom, pour que des personnes de sociétés différentes puissent désigner la même chose et l'entendre de la même façon. C'est une manière de classer les processus et d'en discuter.
 
 Ce n'est pas un flux de travail, il n'impose aucun ordre d'exécution, et ce n'est pas un logiciel. Une plateforme de facturation peut prendre en charge certains processus eTOM. Elle n'est pas eTOM.
 
@@ -23,7 +23,7 @@ Un même événement métier a donc deux coordonnées : quelle partie du métier
 
 ## Pourquoi les couches comptent
 
-La plupart des vrais problèmes surviennent à un passage de relais. Le client demande un forfait mobile. Quelqu'un doit le transformer en un service à configurer, et quelqu'un d'autre en ressources à allouer. Chaque passage change le vocabulaire : commande client, puis commande de service, puis commande de ressource. Nommer la couche dit qui possède l'étape suivante et où une panne risque de se cacher.
+La plupart des vrais problèmes surviennent à un passage de relais. Le client demande un forfait mobile. Quelqu'un doit le transformer en un service à configurer, et quelqu'un d'autre en ressources à allouer. Chaque passage change le vocabulaire : commande client, puis commande de service, puis commande de ressource. Nommer la couche indique qui est responsable de l'étape suivante et où une panne risque de se cacher.
 
 ## Exemple traité
 
@@ -37,16 +37,16 @@ L'histoire synthétique du module 0 : un client commande un forfait mobile, le f
 | 4 | Un numéro et une SIM sont alloués, et le réseau reçoit l'ordre d'activer la ligne | Ressource | Fulfilment |
 | 5 | Le client est informé que la ligne est active | Client | Fulfilment |
 | 6 | La première consommation est enregistrée et valorisée, puis une facture est émise | Client, avec la consommation venue du côté ressource | Billing |
-| 7 | Le client se plaint que la data mobile ne fonctionne pas | Client, puis service, puis ressource | Assurance |
+| 7 | Le client se plaint que les données mobiles ne fonctionnent pas | Client, puis service, puis ressource | Assurance |
 
 Remarquez que les étapes 2 et 6 touchent deux domaines, et que l'étape 7 descend les couches puis remonte. C'est normal : les événements réels tiennent rarement dans une seule case.
 
 ## Erreurs à éviter
 
 - **Le lire comme une séquence.** Les flux décrivent des familles de travail, pas un chemin figé.
-- **Aller toujours au niveau le plus fin.** Commencez grossier. Affinez seulement là où une décision en dépend.
+- **Aller toujours au niveau le plus fin.** Commencez par une vue d'ensemble. Affinez seulement là où une décision en dépend.
 - **Confondre un processus et un système.** « Le système de facturation » n'est pas un processus. Ce que le métier en fait, si.
-- **Forcer une case par étape.** Si une étape couvre honnêtement deux domaines, notez les deux et dites pourquoi.
+- **Forcer une case par étape.** Si une étape couvre réellement deux domaines, notez les deux et dites pourquoi.
 
 ## Exercice
 

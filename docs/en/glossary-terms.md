@@ -4,7 +4,7 @@
 
 These 30 explanations use our modules’ own examples, not official definitions or labels. Read the linked section for the reasoning behind each term.
 
-The [source matrix](../../sources/source-matrix.md) records dated external evidence; the [uncertainty register](../uncertainty-register.md) records its limits. U1 remains partial and U5 remains partial: this glossary states neither a current SID version nor a status for TAM.
+The [source matrix](../../sources/source-matrix.md) records dated external evidence; the [uncertainty register](../uncertainty-register.md) records its limits. U1 and U5 remain partial: this glossary states neither a current SID version nor a status for TAM.
 
 ## 1. Process
 

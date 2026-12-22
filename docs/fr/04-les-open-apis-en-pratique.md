@@ -12,7 +12,7 @@ TM Forum publie un programme Open API et des définitions publiques ([présentat
 
 ## Cinq références, cinq rôles distincts
 
-Numéros, titres et licences ci-dessous ont été vérifiés directement le 16 octobre 2026. Les titres viennent des métadonnées des définitions liées. Définitions et LICENSE pointent vers des commits précis pour rendre la preuve reproductible ; aucun schéma ni exemple de charge utile n’est recopié ici.
+Numéros, titres et licences ci-dessous ont été vérifiés directement le 16 octobre 2026. Les titres viennent des métadonnées des définitions liées. Les liens vers les définitions et les fichiers LICENSE pointent vers des commits précis pour rendre la preuve reproductible ; aucun schéma ni exemple de charge utile n’est recopié ici.
 
 | API | Titre de la définition liée | Interaction proposée | Licence du dépôt |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Ouvrez ensuite la définition TMF622 liée. Comparez en privé votre proposition
 ## Vérifiez-vous
 
 - Pourquoi un contrat d’API ne détermine-t-il pas la base interne de l’application ?
-- Qu’est-ce qui distingue catalogue, inventaire produit et inventaire de service ?
+- Qu’est-ce qui distingue catalogue, inventaire de produits et inventaire de services ?
 - Pourquoi cinq définitions et licences accessibles ne prouvent-elles pas une intégration fonctionnelle ?
 
 ## Limites de ce module

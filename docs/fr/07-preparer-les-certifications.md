@@ -11,11 +11,11 @@ Consultez la [matrice](../../sources/source-matrix.fr.md), notamment tentatives,
 | Sujet | Fait vérifié | Source publique lue le 2026-10-16 |
 |---|---|---|
 | Tentatives | Deux par défaut ; nouvelle tentative sur demande après 14 jours | [Examens](https://www.tmforum.org/learn/education/exams/) |
-| Validité | Certification valable trois ans ; accès au forfait distinct | [Examens](https://www.tmforum.org/learn/education/exams/) |
+| Validité | Certification valable trois ans ; échéance distincte pour l'accès au lot de formation | [Examens](https://www.tmforum.org/learn/education/exams/) |
 | Prérequis | Practitioners exige la certification Fundamentals correspondante | [Examens](https://www.tmforum.org/learn/education/exams/) |
 | Accès membre | Examens présentés comme réservés aux salariés d'entreprises membres | [Accès membre](https://www.tmforum.org/learn/certification/assessments/prove-your-mettle/) |
 
-Exceptions, éligibilité individuelle et durée d'accès par forfait restent à confirmer. Voir U3 et U6 dans le [registre](../uncertainty-register.fr.md). Lire une page publique ne prouve ni l'accès au cours ni le droit de passer l'examen. Revérifiez matrice et conditions officielles avant toute inscription. Aucun accès au portail de formation ni inscription tenté pour ce module.
+Exceptions, éligibilité individuelle et durée d'accès par lot de formation restent à confirmer. Voir U3 et U6 dans le [registre](../uncertainty-register.fr.md). Lire une page publique ne prouve ni l'accès au cours ni le droit de passer l'examen. Revérifiez matrice et conditions officielles avant toute inscription. Aucune inscription ni aucun accès au portail de formation n'ont été tentés pour ce module.
 
 ## Transformer chaque module en compétence
 
@@ -42,9 +42,9 @@ Après un échec du lab, expliquez la règle violée avant de corriger l'entrée
 
 ## Espacer les révisions
 
-Une organisation possible : séance initiale, nouvelle séance deux jours plus tard, puis une semaine après. Ce sont des intervalles de travail proposés, sans affirmation d'optimalité vérifiée. Adaptez-les aux points encore flous. Commencez de mémoire, comparez à la section puis reprenez les réponses incertaines à la séance suivante.
+Une organisation possible : séance initiale, nouvelle séance deux jours plus tard, puis une semaine après. Ce sont des intervalles de travail proposés, sans qu'on ait vérifié qu'ils soient optimaux. Adaptez-les aux points encore flous. Commencez de mémoire, comparez à la section puis reprenez les réponses incertaines à la séance suivante.
 
-Mélangez les modules quand vous rejouez un scénario. Quel objet franchit la frontière ? Quel bloc possède la décision ? Quel contrat décrit l'échange ? Ajoutez ensuite doublon ou retard. Une définition correcte reste ainsi rattachée à une conséquence pratique.
+Mélangez les modules quand vous rejouez un scénario. Quel objet franchit la frontière ? Quel bloc est responsable de la décision ? Quel contrat décrit l'échange ? Ajoutez ensuite doublon ou retard. Une définition correcte reste ainsi rattachée à une conséquence pratique.
 
 ## Exercice
 
@@ -52,10 +52,10 @@ Choisissez deux compétences fragiles dans vos notes privées. Dessinez un relai
 
 ## Vérifiez-vous
 
-- Distinguez-vous validité du certificat et accès au forfait ?
+- Distinguez-vous validité du certificat et accès au lot de formation ?
 - Chaque auto-évaluation repose-t-elle sur une section ou un résultat de lab ?
 - Quelle incertitude demande une réponse officielle avant une inscription ?
 
 ## Limites de ce module
 
-Aucune question officielle, exemple d'examen, ressource de cours protégée ou simulation d'examen inclus. Les questions concernent nos propres exemples. Aucune garantie de couverture, prédiction de réussite ou note officielle de préparation. Seules les quatre conditions ci-dessus sont présentées comme des faits de certification vérifiés ; sources et limites restent dans la matrice.
+Ni question officielle, ni exemple d'examen, ni ressource de cours protégée, ni simulation d'examen ne sont inclus. Les questions concernent nos propres exemples. Aucune garantie de couverture, prédiction de réussite ou note officielle de préparation. Seules les quatre conditions ci-dessus sont présentées comme des faits de certification vérifiés ; sources et limites restent dans la matrice.

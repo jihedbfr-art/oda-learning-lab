@@ -14,7 +14,7 @@ Commencez par le [module 0](00-decouvrir-l-oda.md), puis suivez les prérequis e
 
 ## 3. Que contient la partie vérifiée ?
 
-La section « Vérifié » de la [matrice des sources](../../sources/source-matrix.fr.md) consigne des affirmations précises, leurs sources, dates de lecture et limites. Elle ne signifie pas que chaque phrase des modules, spécification complète ou comportement à l’exécution a été validé indépendamment.
+La section « Vérifié » de la [matrice des sources](../../sources/source-matrix.fr.md) consigne des affirmations précises, leurs sources, dates de lecture et limites. Elle ne signifie pas que chaque phrase des modules, toute spécification complète ou tout comportement à l’exécution a été validé indépendamment.
 
 ## 4. Pourquoi des noms inventés ?
 
@@ -26,7 +26,7 @@ Le parcours aide à raisonner sur ses propres exemples ; il ne délivre aucune c
 
 ## 6. Les questions du quiz viennent-elles d’un examen ?
 
-Non. Elles ont été rédigées pour nos exemples et renvoient aux sections de nos modules. Le [lab d’auto-évaluation](../../labs/07-self-test/README.fr.md) sert à expliquer et à relire, sans note d’examen ni couverture revendiquée d’un examen.
+Non. Elles ont été rédigées pour nos exemples et renvoient aux sections de nos modules. Le [lab d’auto-évaluation](../../labs/07-self-test/README.fr.md) sert à expliquer et à relire, sans note d’examen ni prétention de couvrir un examen.
 
 ## 7. Un lab réussi prouve-t-il la conformité ?
 

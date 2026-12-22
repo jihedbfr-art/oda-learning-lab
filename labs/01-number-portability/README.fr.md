@@ -57,7 +57,7 @@ Cette proposition est discutable ; ce n’est pas un corrigé officiel. Le domai
 | Attendre la réponse / expiration SLA | Partenaire et service | Fulfilment | Attendre un préalable à l’achèvement de la demande |
 | Activer chez le receveur | Service / ressource | Fulfilment | Représenter l’étape de réalisation technique |
 | Notifier la fin | Client | Fulfilment | Annoncer le résultat du changement demandé |
-| Compenser | Service / ressource | Fulfilment | Récupérer après une tentative de fourniture infructueuse |
+| Compenser | Service / ressource | Fulfilment | Reprendre après une tentative de fourniture infructueuse |
 | Revue manuelle | Client / partenaire | Fulfilment ; assurance défendable si traitement d’un incident de service | Une personne examine pourquoi la demande n’a pas abouti |
 
 Un timer ne signifie pas automatiquement assurance. Ici, il encadre une demande de fourniture inachevée. Ce processus ne démontre aucune facturation ; laissez ce flux absent au lieu de forcer tous les flux dans le tableau.

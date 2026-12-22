@@ -6,7 +6,7 @@ Unofficial community lab. Prerequisite: [Module 1 – eTOM in practice](../../do
 
 ## Sources and prerequisites
 
-This guide reads the public [upstream README](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/README.md), [process model](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/src/main/resources/processes/number-portability-saga.bpmn) and [build configuration](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/pom.xml) at revision `9d1bf041bdf051586ba1edfda320649b925d2e5a`, consulted 2026-10-16. The exercise mapping below is our own interpretation.
+This guide draws on the public [upstream README](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/README.md), [process model](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/src/main/resources/processes/number-portability-saga.bpmn) and [build configuration](https://github.com/jihedbfr-art/bpmn-provisioning-patterns/blob/9d1bf041bdf051586ba1edfda320649b925d2e5a/pom.xml) at revision `9d1bf041bdf051586ba1edfda320649b925d2e5a`, consulted 2026-10-16. The exercise mapping below is our own interpretation.
 
 For the Docker route, have Git, Docker with Compose, and local ports 8080, 9092, 16686 and 4318 available. The Maven route needs Java 17 and Maven, as declared by the build and used by the README. Container downloads, storage and compute use local resources; no paid cloud service is needed. Download sizes and resource requirements have not been measured.
 

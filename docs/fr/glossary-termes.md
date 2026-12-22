@@ -32,7 +32,7 @@ Volet fourniture de notre histoire de forfait mobile, du choix de l’acheteur �
 
 ## 5. Assurance
 
-Travail utilisé ici pour examiner une panne de service et rétablir la capacité attendue. L’exemple de panne data passe de la plainte du client à l’investigation côté service et ressource.
+Travail utilisé ici pour examiner une panne de service et rétablir la capacité attendue. L’exemple de panne des données mobiles passe de la plainte du client à l’investigation côté service et ressource.
 
 [Module 1 : Exemple traité](01-etom-en-pratique.md#exemple-traité)
 
@@ -140,7 +140,7 @@ Frontière logicielle autour de travaux regroupés dans notre conception. Nous d
 
 ## 23. Contrat exposé
 
-Opération qu’un composant met à disposition de ses appelants. Notre opération prepare inventée vérifie la demande et retourne une préparation, pas une connexion active.
+Opération qu’un composant met à disposition de ses appelants. Notre opération prepare inventée vérifie la demande et retourne un résultat préparé, pas une connexion active.
 
 [Module 5 : Exemple traité](05-les-composants-en-pratique.md#exemple-traité)
 

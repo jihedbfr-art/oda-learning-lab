@@ -20,9 +20,9 @@ Le mode interactif attend votre réponse avant de révéler une correction propo
 
 ## Lire et vérifier la banque
 
-[questions.fr.csv](questions.fr.csv) et [questions.en.csv](questions.en.csv) partagent les identifiants, cinq par module et trois sur la dérive de contrat du module 5. Colonnes : `id`, `question`, `answer`, `module`, `section`. Le module est un chemin relatif à la racine ; la section est son titre exact. Le chargement vérifie colonnes, champs non vides, identités uniques, au moins trente questions, existence des modules et titres dans la langue choisie.
+[questions.fr.csv](questions.fr.csv) et [questions.en.csv](questions.en.csv) partagent les identifiants, cinq par module et trois sur la dérive de contrat du module 5. Colonnes : `id`, `question`, `answer`, `module`, `section`. Le module est un chemin relatif à la racine ; la section est son titre exact. Le chargement vérifie colonnes, champs non vides, identifiants uniques, au moins trente questions, existence des modules et titres dans la langue choisie.
 
-Exécuté le 2026-10-16 : six tests réussis. À cette date chaque banque contenait trente questions ; corrections et références des soixante questions affichées dans les deux langues. Mode interactif vérifié avec une réponse synthétique dans chaque langue. Tests : paires de questions, tirage unique et reproductible, tirage complet, compte invalide, langue inconnue et références ou identités invalides.
+Exécuté le 2026-10-16 : six tests réussis. À cette date chaque banque contenait trente questions ; corrections et références des soixante questions affichées dans les deux langues. Mode interactif vérifié avec une réponse synthétique dans chaque langue. Tests : paires de questions, tirage unique et reproductible, tirage complet, compte invalide, langue inconnue et références ou identifiants invalides.
 
 ## Travailler une réponse
 

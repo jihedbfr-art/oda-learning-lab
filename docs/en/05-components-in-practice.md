@@ -33,7 +33,7 @@ The consumed operation is declared, not invoked. Passing the name `offer-shelf` 
 
 ## Compare two declarations
 
-[Lab 5](../../labs/05-contract-drift/README.md) compares two invented declarations of operations and flat request fields. Its review policy calls an optional field addition compatible, a field becoming required or a type widening a change to review, and an operation removal, required field removal or incompatible type change a break. Making a field required may already break a caller; the review label asks a person to examine usage, not to assume safety.
+[Lab 5](../../labs/05-contract-drift/README.md) compares two invented declarations of operations and flat request fields. Its review policy calls an optional field addition compatible. A field becoming required or a type widening is a change to review. An operation removal, a required field removal or an incompatible type change is a break. Making a field required may already break a caller; the review label asks a person to examine usage, not to assume safety.
 
 A type widens when its accepted set strictly grows: `integer` to `number`, or `string` to `["string", "null"]`, in this exercise. Unknown types are rejected. These rules belong to our teaching format and do not establish a universal compatibility policy.
 

@@ -2,7 +2,7 @@
 
 [Version française](README.fr.md)
 
-Lab 1 is documented; its interactive session was not run. Lab 2 was executed locally. Labs 3 to 5 were executed locally.
+Lab 1 is documented; its interactive session was not run. Labs 2 to 5 were executed locally.
 
 All labs run locally, use synthetic data only, need no paid service, and make no claim of TM Forum conformance.
 

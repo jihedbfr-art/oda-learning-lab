@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Reprenez le forfait mobile synthétique du [module 5](../../docs/fr/05-les-composants-en-pratique.md). Le bureau des commandes annonce ses responsabilités et ses contrats exposés et consommés par `describe()`. Ces dictionnaires sont inventés ; ils ne constituent aucun manifeste officiel.
+Reprenez le forfait mobile synthétique du [module 5](../../docs/fr/05-les-composants-en-pratique.md). Par `describe()`, le bureau des commandes annonce ses responsabilités ainsi que ses contrats exposés et consommés. Ces dictionnaires sont inventés ; ils ne constituent aucun manifeste officiel.
 
 ## Exécuter
 

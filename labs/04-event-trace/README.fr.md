@@ -14,7 +14,7 @@ python -m unittest discover -s labs/04-event-trace -p test_trace.py
 python tools/check_docs.py
 ```
 
-Exécuté le 2026-10-16 : dix tests réussis. Le mode naïf produit 6 crédits inventés, le mode idempotent et ordonné 3. Les deux affichent le doublon `credit-A`, le hors ordre `restore-A` et le tardif `review-A`. La sortie porte des libellés EN/FR ; les jetons d'événement ne sont pas traduits.
+Exécuté le 2026-10-16 : dix tests réussis. Le mode naïf produit 6 crédits inventés, le mode idempotent et ordonné 3. Les deux affichent le doublon `credit-A`, l’événement hors ordre `restore-A` et l’événement tardif `review-A`. La sortie porte des libellés EN/FR ; les jetons d'événement ne sont pas traduits.
 
 ## Lire le fichier
 

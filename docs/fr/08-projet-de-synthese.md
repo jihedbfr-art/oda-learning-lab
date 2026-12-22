@@ -6,11 +6,11 @@ Ressource communautaire non officielle, sans lien avec TM Forum. Prérequis : mo
 
 ## L'opérateur fictif
 
-L'opérateur fictif de cet exercice vend un forfait mobile depuis une étagère des offres. Son bureau des commandes enregistre le choix et crée un accord forfait. Un atelier connexion demande une affectation à la réserve de kits, puis indique si la connexion demandée fonctionne. Un bureau des nouvelles prévient l'acheteur. Les notes d'usage alimentent le bureau des frais, qui prépare la première feuille de frais. Ensuite, la data tombe en panne. Le bureau des pannes ouvre une note et demande à l'atelier d'examiner le kit attribué. Le rétablissement doit rester lié à l’accord avant d'envisager un ajustement. Les messages peuvent arriver deux fois, tard ou avant leurs prédécesseurs. L'opérateur souhaite repérer les relais perdus sans choisir de technologie. Son équipe de revue dispose uniquement de données synthétiques et d'exercices locaux. Elle doit distinguer conception proposée et comportement observé, puis identifier les preuves manquantes avant toute décision de mise en exploitation.
+L'opérateur fictif de cet exercice vend un forfait mobile depuis une étagère des offres. Son bureau des commandes enregistre le choix et crée un accord forfait. Un atelier connexion demande une affectation à la réserve de kits, puis indique si la connexion demandée fonctionne. Un bureau des nouvelles prévient l'acheteur. Les notes d'usage alimentent le bureau des frais, qui prépare la première feuille de frais. Ensuite, les données mobiles tombent en panne. Le bureau des pannes ouvre une note et demande à l'atelier d'examiner le kit attribué. Le rétablissement doit rester lié à l’accord avant d'envisager un ajustement. Les messages peuvent arriver deux fois, tard ou avant leurs prédécesseurs. L'opérateur souhaite repérer les relais perdus sans choisir de technologie. Son équipe de revue dispose uniquement de données synthétiques et d'exercices locaux. Elle doit distinguer conception proposée et comportement observé, puis identifier les preuves manquantes avant toute décision de mise en exploitation.
 
 ## Dix questions de revue
 
-Les preuves sont attendues, sans présumer leur existence.
+Les liens vers les modules renvoient à nos exemples pédagogiques. La preuve attendue est un livrable de revue, sans présumer qu'elle existe déjà.
 
 | # | Question | Module | Preuve attendue |
 |---|---|---|---|
@@ -29,15 +29,15 @@ Les preuves sont attendues, sans présumer leur existence.
 
 **Proposition discutable, pas un corrigé officiel.** Ces réponses proposent preuves et responsabilités, sans système déployé.
 
-1. La préparation relève du fulfilment, côté client puis service. La panne data traverse client, service et ressource en assurance ; l'ajustement ajoute le billing.
+1. La préparation relève du fulfilment, côté client puis service. La panne des données mobiles traverse client, service et ressource en assurance ; l'ajustement ajoute le billing.
 2. Modifiez le kit attribué en conservant accord forfait et promesse de connexion. Comparez les liens avant et après remplacement.
 3. Conservez `agreement-A` dans préparation, disponibilité, panne et ajustement. Une référence d'incident distincte sépare les réparations du même achat.
-4. L'atelier décide de la disponibilité technique ; le bureau des nouvelles la communique. Le bureau des pannes possède l'investigation, celui des frais la décision d'ajustement.
+4. L'atelier décide de la disponibilité technique ; le bureau des nouvelles la communique. Le bureau des pannes est responsable de l'investigation, celui des frais de la décision d'ajustement.
 5. Accepter la demande signifie que la préparation a réussi. Exigez une preuve distincte de rétablissement ou de disponibilité avant d'annoncer une connexion fonctionnelle.
 6. L'inventaire décrit une instance enregistrée. Gardez l'activation réseau comme interaction manquante plutôt que d'inventer un endpoint.
 7. Le bureau vérifie la demande et conserve l'accord. Son contrat inventé `prepare` rejette champs absents, types incorrects et dépendances non déclarées au lab 3.
 8. Déclarez `offer-shelf` et `read-offer`. Le lab 3 vérifie seulement les noms ; existence de l'offre et disponibilité distante restent à prouver.
-9. Le lab 4 démontre trois crédits inventés plutôt que six avec déduplication et ordre. Après arrêt, atomicité durable de l'ajustement et mémorisation d'identité restent non prouvées.
+9. Le lab 4 démontre trois crédits inventés plutôt que six avec déduplication et ordre. Après un arrêt, l'atomicité durable de l'ajustement et la mémorisation de l'identité restent non prouvées.
 10. Sans rétablissement, laissez ajustement et revue en attente. Confiez l'enquête au bureau des pannes avec l'atelier. Signalez une revue tardive et traitez-la après ses prédécesseurs ; le retard seul ne l'invalide pas.
 
 ## Erreurs à éviter
@@ -52,7 +52,7 @@ Remplacez la SIM puis retirez le rétablissement d'une copie jetable. Répondez 
 
 ## Vérifiez-vous
 
-Classez chaque réponse : sans aide, après relecture ou floue. Nommez une preuve manquante et son responsable. Organisez la révision avec le [module 7](07-preparer-les-certifications.md), sans nouveau fait sur les certifications ici.
+Classez chaque réponse : sans aide, après relecture ou floue. Nommez une preuve manquante et son responsable. Organisez la révision avec le [module 7](07-preparer-les-certifications.md) ; ce module n'ajoute aucun fait sur les certifications.
 
 ## Limites de ce module
 

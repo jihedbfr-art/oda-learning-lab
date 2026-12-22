@@ -14,7 +14,7 @@ Dans notre exercice, le bureau des commandes vérifie une demande de préparatio
 
 La [présentation officielle](https://www.tmforum.org/oda/implementation-architecture/components-canvas), lue le 2026-10-16, présente les composants comme des unités logicielles réutilisables regroupant des fonctions logiques et exposant leurs fonctionnalités par des Open APIs. Elle décrit aussi des définitions lisibles par machine et une exécution sur un Canvas ODA. Ces éléments établissent le concept publié, pas le statut de notre exercice.
 
-L'[annuaire public](https://www.tmforum.org/oda/directory/), lu le 2026-10-16, indique que les fournisseurs entretiennent leurs propres correspondances fonctionnelles. Une entrée d'annuaire ne prouve donc pas que notre fichier Python réussit une évaluation de certification. Les exigences exactes d'un composant officiel, la version de manifeste recommandée et le rattachement de notre exemple restent **à confirmer**. U2 reste ouverte dans le [registre](../uncertainty-register.fr.md). Aucun inventaire, schéma ou dessin officiel n'est reproduit.
+L'[annuaire public](https://www.tmforum.org/oda/directory/), lu le 2026-10-16, indique que les fournisseurs tiennent à jour leurs propres correspondances fonctionnelles. Une entrée d'annuaire ne prouve donc pas que notre fichier Python réussit une évaluation de certification. Les exigences exactes d'un composant officiel, la version de manifeste recommandée et le rattachement de notre exemple restent **à confirmer**. U2 reste ouverte dans le [registre](../uncertainty-register.fr.md). Aucun inventaire, schéma ou dessin officiel n'est reproduit.
 
 ## Exemple traité
 
@@ -27,24 +27,24 @@ Poursuivez l'histoire du forfait mobile. L'étagère des offres présente un ach
 | Contrat consommé | L'étagère propose `read-offer` | Le nom de cette dépendance doit être déclaré |
 | Sortie | Retourner le même accord avec l'état `prepared` | Le test de réussite compare les deux champs |
 
-Le dictionnaire retourné par `describe()` annonce cette petite conception. `prepare()` contrôle la forme de la demande et les noms de dépendances fournis. Son résultat signifie uniquement que la préparation est faite. Aucun atelier connexion ne travaille derrière ce résultat ; personne ne prétend qu'un abonné peut utiliser la data.
+Le dictionnaire retourné par `describe()` annonce cette petite conception. `prepare()` contrôle la forme de la demande et les noms de dépendances fournis. Son résultat signifie uniquement que la préparation est faite. Aucun atelier connexion ne travaille derrière ce résultat ; personne ne prétend qu'un abonné peut utiliser les données mobiles.
 
 L'opération consommée est déclarée, sans être appelée. Fournir le nom `offer-shelf` ne prouve ni l'existence d'une offre ni la disponibilité d'une autre implémentation. Une dépendance `charge-desk` non déclarée est rejetée avant tout résultat. Une dépendance cachée devient ainsi visible sans ajouter de serveur ni d'appel réseau.
 
 ## Comparer deux déclarations
 
-Le [lab 5](../../labs/05-contract-drift/README.fr.md) compare deux déclarations inventées d'opérations et de champs de requête plats. Sa règle de revue classe l'ajout d'un champ optionnel comme compatible, un champ devenu obligatoire ou un type élargi comme à examiner, et le retrait d'une opération, le retrait d'un champ obligatoire ou un changement de type incompatible comme rupture. Rendre un champ obligatoire peut déjà casser un appelant ; le classement à examiner demande de vérifier les usages sans supposer leur sécurité.
+Le [lab 5](../../labs/05-contract-drift/README.fr.md) compare deux déclarations inventées d'opérations et de champs de requête plats. Sa règle de revue classe l'ajout d'un champ optionnel comme compatible. Un champ devenu obligatoire ou un type élargi est à examiner. Le retrait d'une opération, le retrait d'un champ obligatoire ou un changement de type incompatible constitue une rupture. Rendre un champ obligatoire peut déjà casser un appelant ; le classement « à examiner » demande de vérifier les usages, sans les présumer sans risque.
 
 Un type s'élargit lorsque l'ensemble accepté grandit strictement : `integer` vers `number`, ou `string` vers `["string", "null"]`, dans cet exercice. Les types inconnus sont rejetés. Ces règles appartiennent à notre format pédagogique et ne constituent pas une politique universelle de compatibilité.
 
-Deux déclarations identiques peuvent masquer un changement de comportement. Leur comparaison n'appelle aucune opération et n'observe ni ordre des événements, persistance ou idempotence ; il faut des preuves d'exécution telles que le rejeu distinct du lab 4.
+Deux déclarations identiques peuvent masquer un changement de comportement. Leur comparaison n'appelle aucune opération et n'observe ni l'ordre des événements, ni la persistance, ni l'idempotence ; il faut des preuves d'exécution telles que le rejeu distinct du lab 4.
 
 ## Erreurs à éviter
 
 - Faire d'un bloc fonctionnel une frontière de déploiement automatique. Expliquez pourquoi ses responsabilités devraient évoluer ensemble.
 - Décrire seulement les contrats exposés. L'appelant doit aussi comprendre les échecs liés aux services consommés.
 - Lire `prepared` comme `active`. Chaque état demande un sens précis et des preuves adaptées.
-- Présenter une description inventée comme un manifeste officiel. Une lecture facile par machine n'établit aucune conformité.
+- Présenter une description inventée comme un manifeste officiel. La lisibilité et le traitement par machine n'établissent aucune conformité.
 
 ## Exercice
 
@@ -60,4 +60,4 @@ Sur papier, ajoutez l'atelier connexion du module 3. Indiquez ce qu'il reçoit, 
 
 ## Limites de ce module
 
-Le lab est un exercice original de contrat local, en bibliothèque standard Python. Il ne gère ni persistance, authentification, concurrence, découverte de services ou déploiement. Les tests établissent seulement les règles d'entrée et de dépendances décrites. Ils ne prouvent aucune conformité TM Forum ni interopérabilité réelle. Conservez les sources datées ci-dessus auprès de la [matrice](../../sources/source-matrix.fr.md) pour relire le concept public.
+Le lab est un exercice original de contrat local, en bibliothèque standard Python. Il ne gère ni persistance, ni authentification, ni concurrence, ni découverte de services, ni déploiement. Les tests établissent seulement les règles d'entrée et de dépendances décrites. Ils ne prouvent aucune conformité TM Forum ni interopérabilité réelle. Conservez les sources datées ci-dessus auprès de la [matrice](../../sources/source-matrix.fr.md) pour relire le concept public.

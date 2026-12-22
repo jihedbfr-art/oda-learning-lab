@@ -60,4 +60,4 @@ Choisissez un relais. Indiquez qui crée chaque objet, qui le modifie et quelle 
 
 ## Limites de ce module
 
-Le modèle SID complet et les définitions exactes ne sont pas reproduits ici. La présentation publique liste v26.0 ; les pages détaillées étaient inaccessibles pendant cette vérification. Voir U1 dans le [registre d’incertitudes](../uncertainty-register.fr.md) et la [matrice datée](../../sources/source-matrix.fr.md). Cet exercice ne fournit ni noms, attributs ou schéma officiels, ni preuve de conformité.
+Le modèle SID complet et les définitions exactes ne sont pas reproduits ici. La présentation publique mentionne la v26.0 ; les pages détaillées étaient inaccessibles pendant cette vérification. Voir U1 dans le [registre d’incertitudes](../uncertainty-register.fr.md) et la [matrice datée](../../sources/source-matrix.fr.md). Cet exercice ne fournit ni noms, attributs ou schéma officiels, ni preuve de conformité.

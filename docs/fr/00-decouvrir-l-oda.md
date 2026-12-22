@@ -6,11 +6,11 @@ Ressource communautaire non officielle, sans lien avec TM Forum. Les sources et 
 
 ## L'idée en un paragraphe
 
-Un opérateur télécom fait tourner beaucoup d'informatique : commande, facturation, catalogue, activation réseau, traitement des incidents. Pendant des années, chacun de ces éléments était un système séparé et fortement couplé. L'Open Digital Architecture, ou ODA, est la réponse de TM Forum : décrire le métier avec un vocabulaire partagé, découper le logiciel en composants aux interfaces standard, et les exécuter sur une plateforme commune. C'est un plan d'architecture, pas un produit à installer.
+Un opérateur télécom exploite une informatique très diverse : commande, facturation, catalogue, activation réseau, traitement des incidents. Pendant des années, chacun de ces éléments était un système séparé et fortement couplé. L'Open Digital Architecture, ou ODA, est la réponse de TM Forum : décrire le métier avec un vocabulaire partagé, découper le logiciel en composants aux interfaces standard, et les exécuter sur une plateforme commune. C'est un plan d'architecture, pas un produit à installer.
 
 ## Cinq éléments à ne pas confondre
 
-| Élément | La question à laquelle il répond | L'image en une ligne |
+| Élément | La question à laquelle il répond | En une image |
 |---|---|---|
 | Business Process Framework (eTOM) | Que fait l'opérateur, de bout en bout ? | Une carte des processus métier |
 | Information Framework (SID) | De quoi parle le métier ? | Un vocabulaire partagé : client, produit, service, ressource |
@@ -24,8 +24,8 @@ Les confondre est l'erreur de débutant la plus fréquente. eTOM parle de proces
 
 Une partie de ce qui précède peut être consultée directement dans des dépôts publics, ce qui rend le sujet concret.
 
-- L'environnement d'exécution est open source. L'implémentation de référence du Canvas se trouve dans `tmforum-oda/oda-canvas`, sous licence Apache-2.0. Au 15 octobre 2026, ses dernières versions étaient de la série 1.2, avec une préversion (release candidate) 1.2.6 datée du 14 octobre.
-- Un composant est décrit par un manifeste. La définition de ce manifeste dans le Canvas porte actuellement quatre versions : `v1beta2`, `v1beta3`, `v1beta4` et `v1`. Aucune version recommandée n'est établie (U2 reste ouverte), et certaines pages de guidelines décrivent encore la `v1beta2`.
+- L'environnement d'exécution est open source. L'implémentation de référence du Canvas se trouve dans `tmforum-oda/oda-canvas`, sous licence Apache-2.0. Au 15 octobre 2026, ses dernières versions appartenaient à la série 1.2, avec une préversion (release candidate) 1.2.6 datée du 14 octobre.
+- Un composant est décrit par un manifeste. La définition de ce manifeste dans le Canvas porte actuellement quatre versions : `v1beta2`, `v1beta3`, `v1beta4` et `v1`. Aucune version recommandée n'est établie (U2 reste ouverte), et certaines pages de directives décrivent encore la `v1beta2`.
 - Les API standard sont publiées dans une organisation publique distincte, `tmforum-apis`, qui comptait 97 dépôts à la même date. La licence est indiquée dépôt par dépôt : à vérifier avant de réutiliser un fichier.
 
 ## Exercice
